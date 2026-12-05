@@ -17,6 +17,7 @@ appraise 'mongoid-6' do
 end
 
 appraise 'mongoid-5' do
+  gem 'bigdecimal', '~> 1.4'
   gem 'mongoid', '~> 5.0.0'
 end
 
