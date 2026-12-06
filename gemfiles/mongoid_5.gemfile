@@ -4,6 +4,7 @@
 
 source 'http://rubygems.org'
 
+gem 'bigdecimal', '~> 1.4'
 gem 'mongoid', '~> 5.0.0'
 
 gemspec path: '../'

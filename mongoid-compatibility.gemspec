@@ -21,6 +21,6 @@ Gem::Specification.new do |s|
   s.add_development_dependency 'ostruct'
   s.add_development_dependency 'rake'
   s.add_development_dependency 'rspec'
-  s.add_development_dependency 'simplecov', '~> 0.22' if ENV['COVERAGE'] == 'true'
+  s.add_development_dependency 'simplecov', '~> 1.3' if ENV['COVERAGE'] == 'true'
   s.metadata['rubygems_mfa_required'] = 'true'
 end
