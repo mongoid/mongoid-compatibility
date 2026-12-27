@@ -6,6 +6,7 @@ Changelog
 ClassMethods
 config
 dblock
+Dependabot
 Doubrovkine
 Gemfile
 gemspec
@@ -33,6 +34,7 @@ rspec
 RuboCop
 RubyGems
 saisrinivasan
+SHAs
 SimpleCov
 simplecov
 YAML

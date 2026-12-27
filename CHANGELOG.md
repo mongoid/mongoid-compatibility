@@ -1,6 +1,9 @@
 ### 1.1.2 (Next)
 
 * [#31](https://github.com/mongoid/mongoid-compatibility/pull/31): Update development dependencies: simplecov 1.3, rubocop 1.93, and rubocop-rspec 3.11, and pin `bigdecimal` 1.4 for Mongoid 5 - [@dblock](https://github.com/dblock).
+* [#32](https://github.com/mongoid/mongoid-compatibility/pull/32): Pin GitHub Actions to commit SHAs, and have Dependabot update ruby-gem-release and its release workflow in one pull request - [@dblock](https://github.com/dblock).
+* [#32](https://github.com/mongoid/mongoid-compatibility/pull/32): Update danger-pr-comment to 0.4.0 - [@dblock](https://github.com/dblock).
+* [#32](https://github.com/mongoid/mongoid-compatibility/pull/32): Upgrade ruby-gem-release to 0.12.0 - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 1.1.1 (2026/11/24)
